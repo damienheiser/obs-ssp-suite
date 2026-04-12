@@ -1,0 +1,15 @@
+{
+  "name": "obs-ssp-suite",
+  "website": "https://github.com/damienheiser/obs-ssp-suite",
+  "author": "Damien Heiser",
+  "email": "dc@damienheiser.com",
+  "version": "2.0.0",
+  "platformConfig": {
+    "macos": {
+      "bundleId": "com.damienheiser.obs-ssp-suite"
+    }
+  },
+  "uuids": {
+    "windowsApp": "b5c4f1b4-9d8a-4f42-a6a7-0000000ssp00"
+  }
+}
