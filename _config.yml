@@ -1,0 +1,14 @@
+remote_theme: arf-io/pages-theme
+plugins:
+  - jekyll-remote-theme
+title: "OBS SSP suite"
+description: "OBS Studio plugins that receive Z CAM cameras over SSP and send OBS output as an SSP stream, with a standalone C library."
+exclude:
+  - "CMakeLists.txt"
+  - "buildspec.json"
+  - "cmake"
+  - "lib"
+  - "plugins"
+  - "setup.sh"
+  - "thirdpty"
+  - "tools"

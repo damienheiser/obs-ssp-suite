@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" alt="" width="88" height="88">
+
 # obs-ssp-suite
 
 OBS Studio plugins for the [Z CAM Simple Stream Protocol](docs/ssp-wire-protocol.md):
